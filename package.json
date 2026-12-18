@@ -1,0 +1,37 @@
+{
+  "name": "ro-adrese",
+  "version": "0.1.0",
+  "description": "Romanian counties, localities, streets and postal codes, offline: find the postal code of an address and check one. Data: INS SIRUTA 2026 and Posta Romana Infocod.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "data/ro-adrese.json.gz",
+    "DATA-LICENSE.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check-data": "node tools/build.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "romania",
+    "postal-code",
+    "cod-postal",
+    "siruta",
+    "address",
+    "adresa",
+    "localitati",
+    "judete"
+  ],
+  "license": "MIT",
+  "private": true
+}

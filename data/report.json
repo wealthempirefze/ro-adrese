@@ -1,0 +1,401 @@
+{
+  "builder": "ro-adrese-build/1",
+  "release": "siruta-2026s1+infocod-2016.b4153c4571",
+  "expectations": "verifier counts enforced",
+  "sources": [
+    {
+      "file": "siruta_s1_2026.csv",
+      "sha256": "f443e49af2f9c9dce8ea515ae53090a18fb476547466b6cd804051424eaf72c6",
+      "bytes": 892897,
+      "publisher": "INS",
+      "licence": "CC BY 4.0",
+      "date": "2026-08-11",
+      "edition": "SIRUTA semester 1 2026",
+      "role": "counties, UATs, localities, village postal codes"
+    },
+    {
+      "file": "infocod-2016-bucuresti.csv.gz",
+      "sha256": "0b7e0829594c4ff11f2abe058954bfc56a2484f488b0147504973fa9b6558c79",
+      "bytes": 118268,
+      "publisher": "Poșta Română",
+      "licence": "OGL-ROU-1.0",
+      "date": "2016-09-06",
+      "edition": "Infocod Sept. 2016 cu SIRUTA, sheet Bucuresti",
+      "role": "Bucharest streets and postal-code segments"
+    },
+    {
+      "file": "infocod-2016-peste-50k.csv.gz",
+      "sha256": "7ccd9d0b7a8c21ab4b2570adb7c6dd3eaced4aec988cbc4de895b4160b79af5c",
+      "bytes": 300270,
+      "publisher": "Poșta Română",
+      "licence": "OGL-ROU-1.0",
+      "date": "2016-09-06",
+      "edition": "Infocod Sept. 2016 cu SIRUTA, sheet Localitati peste 50.000 loc",
+      "role": "streets and postal-code segments of the 47 cities"
+    },
+    {
+      "file": "infocod-2016-sub-50k.csv.gz",
+      "sha256": "e9745936d751e161b1506aefd3740ec07fc1ee375f30ea07fe392292d8257d6c",
+      "bytes": 191701,
+      "publisher": "Poșta Română",
+      "licence": "OGL-ROU-1.0",
+      "date": "2016-09-06",
+      "edition": "Infocod Sept. 2016 cu SIRUTA, sheet Localitati sub 50.000 loc",
+      "role": "natural spelling of locality names (cross-check of the village codes)"
+    },
+    {
+      "file": "siruta-judete-2013.csv",
+      "sha256": "8b3b823b8564c51804f55bfa68ee5f53f187d6c0eb5a8cf198b4e85df12f744c",
+      "bytes": 835,
+      "publisher": "INS",
+      "licence": "OGL-ROU-1.0",
+      "date": "2013",
+      "edition": "SIRUTA county list 2013",
+      "role": "county mnemonics (AB ... B)"
+    },
+    {
+      "file": "DERIVED-counties.csv",
+      "sha256": "7a992d9157ee3797f7e4ff74f701f38146d138fbc4fdf917519a200534d40eca",
+      "bytes": 1763,
+      "publisher": "research",
+      "licence": "derived",
+      "date": "2026-12-08",
+      "edition": "derived county table",
+      "role": "cross-check only (county code, SIRUTA, postal prefix)"
+    },
+    {
+      "file": "VERIFIER-mfp-national-counts.csv",
+      "sha256": "829303985c44d8fb2005930b659324004fccf2f3b0cff745282743f87097ce64",
+      "bytes": 3715,
+      "publisher": "research verifier",
+      "licence": "derived",
+      "date": "2026-12-08",
+      "edition": "MFP street rows per county",
+      "role": "cross-check only: per-county MFP counts (the MFP layer itself is not among the local sources)"
+    }
+  ],
+  "counts": {
+    "county": 42,
+    "uat": 3181,
+    "locality": 13841,
+    "locality_alias": 15076,
+    "street": 24948,
+    "street_alias": 49896,
+    "postal_code": 54134,
+    "postal_segment": 47679
+  },
+  "localities": {
+    "total": 13841,
+    "withStreets": 53,
+    "withoutStreets": 13788,
+    "displayFromPosta": 13802,
+    "homonymGroups": 407,
+    "homonymLocalities": 910,
+    "postaUatLocalities": 86,
+    "renamedAliases": 10
+  },
+  "streets": {
+    "total": 24948,
+    "mergedSpellings": 0,
+    "segments": 47679,
+    "segmentsWholeStreet": 19234,
+    "segmentsBlocks": 2604,
+    "sideRangesOverlappingTheOtherSide": {
+      "crossSide": 11484,
+      "sameSide": 178
+    }
+  },
+  "postalCodes": {
+    "distinct": 37890,
+    "villageCodeChanged2016to2026": 3,
+    "reverseAmbiguous": [
+      "200058",
+      "200794",
+      "200795",
+      "200801",
+      "240292",
+      "240299",
+      "240440",
+      "240644",
+      "510002",
+      "737240"
+    ],
+    "prefixMismatch": 0
+  },
+  "perCountyVerifier": {
+    "IL": {
+      "mfpRows": 5951,
+      "mfpNamedActive": 4015,
+      "gazetteerStreets": 130
+    },
+    "HR": {
+      "mfpRows": 1350,
+      "mfpNamedActive": 785,
+      "gazetteerStreets": 145
+    },
+    "AB": {
+      "mfpRows": 3527,
+      "mfpNamedActive": 1802,
+      "gazetteerStreets": 498
+    },
+    "AR": {
+      "mfpRows": 2724,
+      "mfpNamedActive": 1597,
+      "gazetteerStreets": 803
+    },
+    "AG": {
+      "mfpRows": 3632,
+      "mfpNamedActive": 2347,
+      "gazetteerStreets": 390
+    },
+    "BC": {
+      "mfpRows": 2651,
+      "mfpNamedActive": 1790,
+      "gazetteerStreets": 463
+    },
+    "BH": {
+      "mfpRows": 3031,
+      "mfpNamedActive": 1909,
+      "gazetteerStreets": 825
+    },
+    "BN": {
+      "mfpRows": 1040,
+      "mfpNamedActive": 587,
+      "gazetteerStreets": 361
+    },
+    "BT": {
+      "mfpRows": 3041,
+      "mfpNamedActive": 2403,
+      "gazetteerStreets": 293
+    },
+    "BR": {
+      "mfpRows": 3205,
+      "mfpNamedActive": 2700,
+      "gazetteerStreets": 502
+    },
+    "BV": {
+      "mfpRows": 3352,
+      "mfpNamedActive": 2694,
+      "gazetteerStreets": 716
+    },
+    "BZ": {
+      "mfpRows": 3129,
+      "mfpNamedActive": 2381,
+      "gazetteerStreets": 346
+    },
+    "CL": {
+      "mfpRows": 4384,
+      "mfpNamedActive": 4032,
+      "gazetteerStreets": 264
+    },
+    "CS": {
+      "mfpRows": 1516,
+      "mfpNamedActive": 871,
+      "gazetteerStreets": 291
+    },
+    "CJ": {
+      "mfpRows": 3667,
+      "mfpNamedActive": 2751,
+      "gazetteerStreets": 1470
+    },
+    "CT": {
+      "mfpRows": 8701,
+      "mfpNamedActive": 7646,
+      "gazetteerStreets": 742
+    },
+    "CV": {
+      "mfpRows": 926,
+      "mfpNamedActive": 616,
+      "gazetteerStreets": 216
+    },
+    "DB": {
+      "mfpRows": 3597,
+      "mfpNamedActive": 2699,
+      "gazetteerStreets": 248
+    },
+    "DJ": {
+      "mfpRows": 6959,
+      "mfpNamedActive": 5624,
+      "gazetteerStreets": 832
+    },
+    "GL": {
+      "mfpRows": 3325,
+      "mfpNamedActive": 2705,
+      "gazetteerStreets": 583
+    },
+    "GR": {
+      "mfpRows": 4549,
+      "mfpNamedActive": 4173,
+      "gazetteerStreets": 355
+    },
+    "GJ": {
+      "mfpRows": 1409,
+      "mfpNamedActive": 658,
+      "gazetteerStreets": 232
+    },
+    "HD": {
+      "mfpRows": 2579,
+      "mfpNamedActive": 1568,
+      "gazetteerStreets": 561
+    },
+    "IS": {
+      "mfpRows": 5323,
+      "mfpNamedActive": 4069,
+      "gazetteerStreets": 931
+    },
+    "IF": {
+      "mfpRows": 7611,
+      "mfpNamedActive": 4948,
+      "gazetteerStreets": 0
+    },
+    "MM": {
+      "mfpRows": 2334,
+      "mfpNamedActive": 1632,
+      "gazetteerStreets": 378
+    },
+    "MH": {
+      "mfpRows": 1166,
+      "mfpNamedActive": 616,
+      "gazetteerStreets": 249
+    },
+    "MS": {
+      "mfpRows": 2846,
+      "mfpNamedActive": 1816,
+      "gazetteerStreets": 463
+    },
+    "NT": {
+      "mfpRows": 3268,
+      "mfpNamedActive": 2454,
+      "gazetteerStreets": 526
+    },
+    "OT": {
+      "mfpRows": 6976,
+      "mfpNamedActive": 6218,
+      "gazetteerStreets": 181
+    },
+    "PH": {
+      "mfpRows": 4421,
+      "mfpNamedActive": 3182,
+      "gazetteerStreets": 901
+    },
+    "SJ": {
+      "mfpRows": 1044,
+      "mfpNamedActive": 611,
+      "gazetteerStreets": 242
+    },
+    "SM": {
+      "mfpRows": 2234,
+      "mfpNamedActive": 1595,
+      "gazetteerStreets": 426
+    },
+    "SB": {
+      "mfpRows": 2843,
+      "mfpNamedActive": 2226,
+      "gazetteerStreets": 1045
+    },
+    "SV": {
+      "mfpRows": 3671,
+      "mfpNamedActive": 2463,
+      "gazetteerStreets": 305
+    },
+    "TR": {
+      "mfpRows": 3284,
+      "mfpNamedActive": 2562,
+      "gazetteerStreets": 59
+    },
+    "TM": {
+      "mfpRows": 4946,
+      "mfpNamedActive": 3857,
+      "gazetteerStreets": 1207
+    },
+    "TL": {
+      "mfpRows": 6612,
+      "mfpNamedActive": 5361,
+      "gazetteerStreets": 349
+    },
+    "VL": {
+      "mfpRows": 2222,
+      "mfpNamedActive": 1272,
+      "gazetteerStreets": 333
+    },
+    "VS": {
+      "mfpRows": 1772,
+      "mfpNamedActive": 864,
+      "gazetteerStreets": 459
+    },
+    "VN": {
+      "mfpRows": 1846,
+      "mfpNamedActive": 1177,
+      "gazetteerStreets": 280
+    },
+    "B": {
+      "mfpRows": 6965,
+      "mfpNamedActive": 4323,
+      "gazetteerStreets": 5348
+    }
+  },
+  "notLoaded": [
+    "MFP 2016 street nomenclature (only a Bacău excerpt is among the local sources): streets of small towns and villages are absent, street lookups there answer no-street-data",
+    "OpenStreetMap, courier nomenclatures"
+  ],
+  "warnings": {
+    "Poșta village row not loaded (no SIRUTA 2026 locality it can be tied to with certainty)": {
+      "count": 34,
+      "examples": [
+        "Ilfov / Pipera (Voluntari) / ",
+        "Prahova / Colonia Brazi / 130712",
+        "Prahova / Brebu / 51626",
+        "Dâmboviţa / Cândeşti / 39967",
+        "Dâmboviţa / Valea Lungă / 8354"
+      ]
+    },
+    "2016 spelling not used as an alias (it names another locality of the county: swapped ids)": {
+      "count": 4,
+      "examples": [
+        "19757: Mușătești",
+        "19052: Gălășești",
+        "17655: Mustățești",
+        "59737: Pădurenii"
+      ]
+    },
+    "village postal code differs between Infocod 2016 and SIRUTA 2026 (SIRUTA 2026 kept)": {
+      "count": 3,
+      "examples": [
+        "102400: 087013 -> 087066",
+        "101047: 087066 -> 087013",
+        "163798: 737233 -> 737240"
+      ]
+    },
+    "number text not understood (the code stays valid for the street, never chosen by number)": {
+      "count": 64,
+      "examples": [
+        "infocod Bucuresti line 11905: nr. 27-175; 8/190",
+        "infocod peste 50k line 1407: nr. 9B-C, 9E",
+        "infocod peste 50k line 1784: km. 8",
+        "infocod peste 50k line 1940: nr. 9-57; bl. 85, 87-89",
+        "infocod peste 50k line 1941: nr. 12-66; bl. 12A, 26, 28"
+      ]
+    },
+    "city name with surrounding spaces (trimmed)": {
+      "count": 37,
+      "examples": [
+        "infocod peste 50k line 11560: \"Cluj-Napoca \"",
+        "infocod peste 50k line 12348: \"Cluj-Napoca \"",
+        "infocod peste 50k line 12349: \"Cluj-Napoca \"",
+        "infocod peste 50k line 12350: \"Cluj-Napoca \"",
+        "infocod peste 50k line 12351: \"Cluj-Napoca \""
+      ]
+    },
+    "postal code shared by several localities (reverse lookup answers \"unknown\")": {
+      "count": 10,
+      "examples": [
+        "200058",
+        "200794",
+        "200795",
+        "200801",
+        "240292"
+      ]
+    }
+  },
+  "errors": []
+}
